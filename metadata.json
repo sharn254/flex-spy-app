@@ -1,0 +1,8 @@
+{
+  "name": "Flex Spy",
+  "description": "Advanced Multi-Agent Espionage Suite with real-time monitoring, AI analytics, and high-density terminal interface.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
